@@ -38,8 +38,8 @@ bool shouldShowStreak(std::string levelID) {
 }
 
 class $modify(MoreThan100PlayLayer, PlayLayer) {
-  bool init(GJGameLevel *level, bool p1, bool p2) {
-    if (!PlayLayer::init(level, p1, p2))
+  bool init(GJGameLevel *level, bool dontCreateObjects) {
+  if (!PlayLayer::init(level, dontCreateObjects))
       return false;
 
     std::string streakKey = "current-streak-" + getLevelKey(m_level);
